@@ -178,7 +178,7 @@
   {
     "name": "tailscale-config-for-ai-services",
     "description": "About Using OpenAI ChatGPT / Google Gemini / Anthropic Claude / Amazon Bedrock with Tailscale with an app connector, from an unrestricted region.",
-    "stars": 21,
+    "stars": 22,
     "forks": 1,
     "language": "JavaScript",
     "url": "https://github.com/gabrielkoo/tailscale-config-for-ai-services",
@@ -195,7 +195,7 @@
       "proxy",
       "tailscale"
     ],
-    "updated_at": "2026-11-04T17:06:32Z"
+    "updated_at": "2026-11-18T23:25:13Z"
   },
   {
     "name": "twitter-post-metric-badge",

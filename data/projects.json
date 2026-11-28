@@ -179,7 +179,7 @@
     "name": "tailscale-config-for-ai-services",
     "description": "About Using OpenAI ChatGPT / Google Gemini / Anthropic Claude / Amazon Bedrock with Tailscale with an app connector, from an unrestricted region.",
     "stars": 22,
-    "forks": 1,
+    "forks": 2,
     "language": "JavaScript",
     "url": "https://github.com/gabrielkoo/tailscale-config-for-ai-services",
     "topics": [
@@ -286,7 +286,7 @@
     "name": "openvpn-configs-for-ai-services",
     "description": "Using OpenAI ChatGPT / Google Gemini / Anthropic Claude / Amazon Bedrock with OpenVPN include tunneling, from an unrestricted region.",
     "stars": 5,
-    "forks": 2,
+    "forks": 3,
     "language": "Python",
     "url": "https://github.com/gabrielkoo/openvpn-configs-for-ai-services",
     "topics": [

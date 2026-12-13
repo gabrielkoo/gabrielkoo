@@ -1,5 +1,15 @@
 [
   {
+    "name": "muse-aws-propose-only",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "url": "https://github.com/gabrielkoo/muse-aws-propose-only",
+    "topics": [],
+    "updated_at": "2026-12-13T11:07:24Z"
+  },
+  {
     "name": "tourbillon",
     "description": "Interactive procedurally generated 3D tourbillon study built with Three.js",
     "stars": 0,
@@ -263,7 +273,7 @@
   {
     "name": "wireguard-configs-for-ai-services",
     "description": "Using OpenAI ChatGPT / Google Gemini / Anthropic Claude / Amazon Bedrock with WireGuard include tunneling, from an unrestricted region.",
-    "stars": 17,
+    "stars": 18,
     "forks": 4,
     "language": "Python",
     "url": "https://github.com/gabrielkoo/wireguard-configs-for-ai-services",
@@ -280,7 +290,7 @@
       "split-tunnel",
       "wireguard"
     ],
-    "updated_at": "2026-11-04T07:01:46Z"
+    "updated_at": "2026-12-13T03:32:23Z"
   },
   {
     "name": "openvpn-configs-for-ai-services",
